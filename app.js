@@ -209,8 +209,8 @@ function showLogin() {
     <h1>ورود به نسخه نمایشی</h1>
     <p>اطلاعات فقط در همین مرورگر ذخیره می‌شود. از داده‌های آزمایشی استفاده کنید.</p>
     <form id="login" autocomplete="off">
-      <label class="field">حساب نمایشی<select name="username">${demoUsers.map(([id,label])=>`<option value="${id}">${label} · ${id}</option>`).join('')}</select></label>
-      <label class="field">رمز نمایشی برای همه نقش‌ها<code>demo</code><input dir="ltr" name="password" type="text" autocomplete="off" spellcheck="false" required maxlength="16"></label>
+      <label class="field">نام کاربری<select name="username" dir="ltr">${demoUsers.map(id=>`<option value="${id}">${id}</option>`).join('')}</select></label>
+      <label class="field">رمز نمایشی<code>demo</code><input dir="ltr" name="password" type="text" autocomplete="off" spellcheck="false" required maxlength="16"></label>
       <p role="alert" class="negative" id="login-error"></p>
       <button type="submit" class="button primary">ورود</button>
     </form><footer class="designer-credit">طراح برنامه <strong>بهار موسائی شیرمحمد</strong></footer></section></main>`;
