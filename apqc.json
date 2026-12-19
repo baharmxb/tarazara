@@ -1,0 +1,1357 @@
+[
+  {
+    "code": "9.0",
+    "title": "Manage Financial Resources",
+    "id": 17058
+  },
+  {
+    "code": "9.1",
+    "title": "Perform planning and management accounting",
+    "id": 10728
+  },
+  {
+    "code": "9.1.1",
+    "title": "Develop and manage financial resources strategy",
+    "id": 21694
+  },
+  {
+    "code": "9.1.2",
+    "title": "Perform planning/budgeting/forecasting",
+    "id": 10738
+  },
+  {
+    "code": "9.1.2.1",
+    "title": "Develop and maintain budget policies and procedures",
+    "id": 10771
+  },
+  {
+    "code": "9.1.2.2",
+    "title": "Prepare periodic budgets and plans",
+    "id": 10772
+  },
+  {
+    "code": "9.1.2.3",
+    "title": "Operationalize and implement plans to achieve budget",
+    "id": 20135
+  },
+  {
+    "code": "9.1.2.4",
+    "title": "Prepare periodic financial forecasts",
+    "id": 10773
+  },
+  {
+    "code": "9.1.2.5",
+    "title": "Perform variance analysis against forecasts and budgets",
+    "id": 20136
+  },
+  {
+    "code": "9.1.2.6",
+    "title": "Report on profitability",
+    "id": 11175
+  },
+  {
+    "code": "9.1.3",
+    "title": "Perform cost accounting and control",
+    "id": 10739
+  },
+  {
+    "code": "9.1.3.1",
+    "title": "Perform inventory accounting",
+    "id": 10774
+  },
+  {
+    "code": "9.1.3.2",
+    "title": "Perform profit center accounting",
+    "id": 14057
+  },
+  {
+    "code": "9.1.3.3",
+    "title": "Perform cost of sales analysis",
+    "id": 10775
+  },
+  {
+    "code": "9.1.3.4",
+    "title": "Perform product costing",
+    "id": 10776
+  },
+  {
+    "code": "9.1.3.5",
+    "title": "Perform variance analysis",
+    "id": 10777
+  },
+  {
+    "code": "9.1.3.6",
+    "title": "Report on profitability",
+    "id": 11175
+  },
+  {
+    "code": "9.1.4",
+    "title": "Perform cost management",
+    "id": 10740
+  },
+  {
+    "code": "9.1.4.1",
+    "title": "Determine key cost drivers",
+    "id": 10778
+  },
+  {
+    "code": "9.1.4.2",
+    "title": "Measure cost drivers",
+    "id": 10779
+  },
+  {
+    "code": "9.1.4.3",
+    "title": "Determine critical activities",
+    "id": 10780
+  },
+  {
+    "code": "9.1.4.4",
+    "title": "Manage asset resource deployment and utilization",
+    "id": 10781
+  },
+  {
+    "code": "9.1.4.5",
+    "title": "Track performance of new-customer and product strategies",
+    "id": 10786
+  },
+  {
+    "code": "9.1.4.6",
+    "title": "Prepare activity-based performance measures",
+    "id": 10787
+  },
+  {
+    "code": "9.1.4.7",
+    "title": "Manage continuous cost improvement",
+    "id": 10788
+  },
+  {
+    "code": "9.1.5",
+    "title": "Evaluate and manage financial performance",
+    "id": 10741
+  },
+  {
+    "code": "9.1.5.1",
+    "title": "Assess customer and product profitability",
+    "id": 10782
+  },
+  {
+    "code": "9.1.5.2",
+    "title": "Evaluate new products",
+    "id": 10783
+  },
+  {
+    "code": "9.1.5.3",
+    "title": "Perform life cycle costing",
+    "id": 10784
+  },
+  {
+    "code": "9.1.5.4",
+    "title": "Optimize customer and product mix",
+    "id": 10785
+  },
+  {
+    "code": "9.1.5.5",
+    "title": "Track performance of new-customer and product strategies",
+    "id": 10786
+  },
+  {
+    "code": "9.1.5.6",
+    "title": "Prepare activity-based performance measures",
+    "id": 10787
+  },
+  {
+    "code": "9.1.5.7",
+    "title": "Manage continuous cost improvement",
+    "id": 10788
+  },
+  {
+    "code": "9.2",
+    "title": "Perform revenue accounting",
+    "id": 10729
+  },
+  {
+    "code": "9.2.1",
+    "title": "Process customer credit",
+    "id": 10742
+  },
+  {
+    "code": "9.2.1.1",
+    "title": "Establish credit policies",
+    "id": 10789
+  },
+  {
+    "code": "9.2.1.2",
+    "title": "Analyze/Approve new account applications",
+    "id": 10790
+  },
+  {
+    "code": "9.2.1.3",
+    "title": "Analyze credit scoring history",
+    "id": 14187
+  },
+  {
+    "code": "9.2.1.4",
+    "title": "Forecast credit scoring requirement",
+    "id": 14188
+  },
+  {
+    "code": "9.2.1.5",
+    "title": "Review existing accounts",
+    "id": 10791
+  },
+  {
+    "code": "9.2.1.6",
+    "title": "Produce credit/collection reports",
+    "id": 10792
+  },
+  {
+    "code": "9.2.1.7",
+    "title": "Reinstate or suspend accounts based on credit policies",
+    "id": 10793
+  },
+  {
+    "code": "9.2.2",
+    "title": "Invoice customer",
+    "id": 10743
+  },
+  {
+    "code": "9.2.2.1",
+    "title": "Maintain customer/product master files",
+    "id": 10794
+  },
+  {
+    "code": "9.2.2.2",
+    "title": "Generate customer billing data",
+    "id": 10795
+  },
+  {
+    "code": "9.2.2.3",
+    "title": "Transmit billing data to customers",
+    "id": 10796
+  },
+  {
+    "code": "9.2.2.4",
+    "title": "Post receivable entries",
+    "id": 10797
+  },
+  {
+    "code": "9.2.2.5",
+    "title": "Resolve customer billing inquiries",
+    "id": 10798
+  },
+  {
+    "code": "9.2.3",
+    "title": "Process accounts receivable (AR)",
+    "id": 10744
+  },
+  {
+    "code": "9.2.3.1",
+    "title": "Establish AR policies",
+    "id": 10799
+  },
+  {
+    "code": "9.2.3.2",
+    "title": "Receive/Deposit customer payments",
+    "id": 10800
+  },
+  {
+    "code": "9.2.3.3",
+    "title": "Apply cash remittances",
+    "id": 10801
+  },
+  {
+    "code": "9.2.3.4",
+    "title": "Prepare AR reports",
+    "id": 10802
+  },
+  {
+    "code": "9.2.3.5",
+    "title": "Post AR activity to the general ledger",
+    "id": 10803
+  },
+  {
+    "code": "9.2.4",
+    "title": "Manage and process collections",
+    "id": 10745
+  },
+  {
+    "code": "9.2.4.1",
+    "title": "Establish policies for delinquent accounts",
+    "id": 10804
+  },
+  {
+    "code": "9.2.4.2",
+    "title": "Analyze delinquent account balances",
+    "id": 10805
+  },
+  {
+    "code": "9.2.4.3",
+    "title": "Correspond/Negotiate with delinquent accounts",
+    "id": 10806
+  },
+  {
+    "code": "9.2.4.4",
+    "title": "Discuss account resolution with internal parties",
+    "id": 10807
+  },
+  {
+    "code": "9.2.4.5",
+    "title": "Process adjustments/write off balances",
+    "id": 10808
+  },
+  {
+    "code": "9.2.4.6",
+    "title": "Perform recovery workout",
+    "id": 14007
+  },
+  {
+    "code": "9.2.4.7",
+    "title": "Manage default accounts",
+    "id": 14008
+  },
+  {
+    "code": "9.2.5",
+    "title": "Manage and process adjustments/deductions",
+    "id": 10746
+  },
+  {
+    "code": "9.2.5.1",
+    "title": "Establish policies/procedures for adjustments",
+    "id": 10809
+  },
+  {
+    "code": "9.2.5.2",
+    "title": "Analyze adjustments",
+    "id": 10810
+  },
+  {
+    "code": "9.2.5.3",
+    "title": "Correspond/Negotiate with customer",
+    "id": 10811
+  },
+  {
+    "code": "9.2.5.4",
+    "title": "Discuss resolution with internal parties",
+    "id": 10812
+  },
+  {
+    "code": "9.2.5.5",
+    "title": "Prepare chargeback invoices",
+    "id": 10813
+  },
+  {
+    "code": "9.2.5.6",
+    "title": "Process related entries",
+    "id": 10814
+  },
+  {
+    "code": "9.3",
+    "title": "Perform general accounting and reporting",
+    "id": 10730
+  },
+  {
+    "code": "9.3.1",
+    "title": "Manage financial policies and procedures",
+    "id": 10747
+  },
+  {
+    "code": "9.3.1.1",
+    "title": "Negotiate service-level agreements",
+    "id": 10815
+  },
+  {
+    "code": "9.3.1.2",
+    "title": "Establish accounting policies",
+    "id": 10816
+  },
+  {
+    "code": "9.3.1.3",
+    "title": "Publish accounting policies",
+    "id": 20604
+  },
+  {
+    "code": "9.3.1.4",
+    "title": "Set and enforce approval limits",
+    "id": 10817
+  },
+  {
+    "code": "9.3.1.5",
+    "title": "Establish common financial systems",
+    "id": 10818
+  },
+  {
+    "code": "9.3.2",
+    "title": "Perform general accounting",
+    "id": 10748
+  },
+  {
+    "code": "9.3.2.1",
+    "title": "Maintain chart of accounts",
+    "id": 10819
+  },
+  {
+    "code": "9.3.2.2",
+    "title": "Process journal entries",
+    "id": 10820
+  },
+  {
+    "code": "9.3.2.3",
+    "title": "Process allocations",
+    "id": 10821
+  },
+  {
+    "code": "9.3.2.4",
+    "title": "Process period end adjustments",
+    "id": 10822
+  },
+  {
+    "code": "9.3.2.5",
+    "title": "Post and reconcile intercompany transactions",
+    "id": 10823
+  },
+  {
+    "code": "9.3.2.6",
+    "title": "Reconcile general ledger accounts",
+    "id": 10824
+  },
+  {
+    "code": "9.3.2.7",
+    "title": "Perform consolidations and process eliminations",
+    "id": 10825
+  },
+  {
+    "code": "9.3.2.8",
+    "title": "Prepare trial balance",
+    "id": 10826
+  },
+  {
+    "code": "9.3.2.9",
+    "title": "Prepare and post management adjustments",
+    "id": 10827
+  },
+  {
+    "code": "9.3.3",
+    "title": "Perform fixed-asset accounting",
+    "id": 10749
+  },
+  {
+    "code": "9.3.3.1",
+    "title": "Establish fixed-asset policies and procedures",
+    "id": 10828
+  },
+  {
+    "code": "9.3.3.2",
+    "title": "Maintain fixed-asset master data files",
+    "id": 10829
+  },
+  {
+    "code": "9.3.3.3",
+    "title": "Process and record fixed-asset additions and retires",
+    "id": 10830
+  },
+  {
+    "code": "9.3.3.4",
+    "title": "Process and record fixed-asset adjustments, enhancements, revaluations, and transfers",
+    "id": 10831
+  },
+  {
+    "code": "9.3.3.5",
+    "title": "Process and record fixed-asset maintenance and repair expenses",
+    "id": 10832
+  },
+  {
+    "code": "9.3.3.6",
+    "title": "Calculate and record depreciation expense",
+    "id": 10833
+  },
+  {
+    "code": "9.3.3.7",
+    "title": "Reconcile fixed-asset ledger",
+    "id": 10834
+  },
+  {
+    "code": "9.3.3.8",
+    "title": "Track fixed-assets including physical inventory",
+    "id": 10835
+  },
+  {
+    "code": "9.3.3.9",
+    "title": "Provide fixed-asset data to support tax, statutory, and regulatory reporting",
+    "id": 10836
+  },
+  {
+    "code": "9.3.4",
+    "title": "Perform financial reporting",
+    "id": 10750
+  },
+  {
+    "code": "9.3.4.1",
+    "title": "Prepare business unit financial statements",
+    "id": 10837
+  },
+  {
+    "code": "9.3.4.2",
+    "title": "Prepare consolidated financial statements",
+    "id": 10838
+  },
+  {
+    "code": "9.3.4.3",
+    "title": "Perform business unit reporting/review management reports",
+    "id": 10839
+  },
+  {
+    "code": "9.3.4.4",
+    "title": "Perform consolidated reporting/review of cost management reports",
+    "id": 10840
+  },
+  {
+    "code": "9.3.4.5",
+    "title": "Prepare statements for board review",
+    "id": 10841
+  },
+  {
+    "code": "9.3.4.6",
+    "title": "Produce quarterly/annual filings and shareholder reports",
+    "id": 10842
+  },
+  {
+    "code": "9.3.4.7",
+    "title": "Produce regulatory reports",
+    "id": 10843
+  },
+  {
+    "code": "9.3.4.8",
+    "title": "Perform legal and management consolidation",
+    "id": 14074
+  },
+  {
+    "code": "9.4",
+    "title": "Manage fixed-asset project accounting",
+    "id": 10731
+  },
+  {
+    "code": "9.4.1",
+    "title": "Perform capital planning and project approval",
+    "id": 10751
+  },
+  {
+    "code": "9.4.1.1",
+    "title": "Develop capital investment policies and procedures",
+    "id": 10844
+  },
+  {
+    "code": "9.4.1.2",
+    "title": "Develop and approve capital expenditure plans and budgets",
+    "id": 10845
+  },
+  {
+    "code": "9.4.1.3",
+    "title": "Review and approve capital projects and fixed-asset acquisitions",
+    "id": 10846
+  },
+  {
+    "code": "9.4.1.4",
+    "title": "Conduct financial justification for project approval",
+    "id": 10847
+  },
+  {
+    "code": "9.4.2",
+    "title": "Perform capital project accounting",
+    "id": 10752
+  },
+  {
+    "code": "9.4.2.1",
+    "title": "Create project account codes",
+    "id": 10848
+  },
+  {
+    "code": "9.4.2.2",
+    "title": "Record project-related transactions",
+    "id": 10849
+  },
+  {
+    "code": "9.4.2.3",
+    "title": "Monitor and track capital projects and budget spending",
+    "id": 10850
+  },
+  {
+    "code": "9.4.2.4",
+    "title": "Close/capitalize projects",
+    "id": 10851
+  },
+  {
+    "code": "9.4.2.5",
+    "title": "Measure financial returns on completed capital projects",
+    "id": 10852
+  },
+  {
+    "code": "9.5",
+    "title": "Process payroll",
+    "id": 10732
+  },
+  {
+    "code": "9.5.1",
+    "title": "Report time",
+    "id": 10753
+  },
+  {
+    "code": "9.5.1.1",
+    "title": "Establish policies and procedures",
+    "id": 10853
+  },
+  {
+    "code": "9.5.1.2",
+    "title": "Collect and record employee time worked",
+    "id": 10854
+  },
+  {
+    "code": "9.5.1.3",
+    "title": "Analyze and report paid and unpaid leave",
+    "id": 10855
+  },
+  {
+    "code": "9.5.1.4",
+    "title": "Monitor regular, overtime, and other hours",
+    "id": 10856
+  },
+  {
+    "code": "9.5.1.5",
+    "title": "Analyze and report employee utilization",
+    "id": 10857
+  },
+  {
+    "code": "9.5.2",
+    "title": "Manage pay",
+    "id": 10754
+  },
+  {
+    "code": "9.5.2.1",
+    "title": "Enter employee time worked into payroll system",
+    "id": 10858
+  },
+  {
+    "code": "9.5.2.2",
+    "title": "Maintain and administer employee earnings information",
+    "id": 10859
+  },
+  {
+    "code": "9.5.2.3",
+    "title": "Maintain and administer applicable deductions",
+    "id": 10860
+  },
+  {
+    "code": "9.5.2.4",
+    "title": "Monitor changes in tax status of employees",
+    "id": 10861
+  },
+  {
+    "code": "9.5.2.5",
+    "title": "Process and distribute payments",
+    "id": 10862
+  },
+  {
+    "code": "9.5.2.6",
+    "title": "Process and distribute manual checks",
+    "id": 10863
+  },
+  {
+    "code": "9.5.2.7",
+    "title": "Process period-end adjustments",
+    "id": 10864
+  },
+  {
+    "code": "9.5.2.8",
+    "title": "Respond to employee payroll inquiries",
+    "id": 10865
+  },
+  {
+    "code": "9.5.3",
+    "title": "Manage and process payroll taxes",
+    "id": 10755
+  },
+  {
+    "code": "9.5.3.1",
+    "title": "Develop tax plan",
+    "id": 14075
+  },
+  {
+    "code": "9.5.3.2",
+    "title": "Manage tax plan",
+    "id": 14076
+  },
+  {
+    "code": "9.5.3.3",
+    "title": "Calculate and pay applicable payroll taxes",
+    "id": 10866
+  },
+  {
+    "code": "9.5.3.4",
+    "title": "Produce and distribute employee annual tax statements",
+    "id": 10867
+  },
+  {
+    "code": "9.5.3.5",
+    "title": "File regulatory payroll tax forms",
+    "id": 10868
+  },
+  {
+    "code": "9.6",
+    "title": "Process accounts payable and expense reimbursements",
+    "id": 10733
+  },
+  {
+    "code": "9.6.1",
+    "title": "Process accounts payable (AP)",
+    "id": 10756
+  },
+  {
+    "code": "9.6.1.1",
+    "title": "Verify AP pay file with purchase order vendor master file",
+    "id": 10869
+  },
+  {
+    "code": "9.6.1.2",
+    "title": "Maintain/Manage electronic commerce",
+    "id": 10870
+  },
+  {
+    "code": "9.6.1.3",
+    "title": "Audit invoices and key data in AP system",
+    "id": 10871
+  },
+  {
+    "code": "9.6.1.4",
+    "title": "Approve payments",
+    "id": 10872
+  },
+  {
+    "code": "9.6.1.5",
+    "title": "Process financial accruals and reversals",
+    "id": 10873
+  },
+  {
+    "code": "9.6.1.6",
+    "title": "Process payables taxes",
+    "id": 10874
+  },
+  {
+    "code": "9.6.1.7",
+    "title": "Research/Resolve payable exceptions",
+    "id": 10875
+  },
+  {
+    "code": "9.6.1.8",
+    "title": "Process payments",
+    "id": 10876
+  },
+  {
+    "code": "9.6.1.9",
+    "title": "Respond to AP inquiries",
+    "id": 10877
+  },
+  {
+    "code": "9.6.1.10",
+    "title": "Retain records",
+    "id": 10878
+  },
+  {
+    "code": "9.6.1.11",
+    "title": "Adjust accounting records",
+    "id": 10879
+  },
+  {
+    "code": "9.6.2",
+    "title": "Process expense reimbursements",
+    "id": 10757
+  },
+  {
+    "code": "9.6.2.1",
+    "title": "Establish and communicate expense reimbursement policies and approval limits",
+    "id": 10880
+  },
+  {
+    "code": "9.6.2.2",
+    "title": "Capture and report relevant tax data",
+    "id": 10881
+  },
+  {
+    "code": "9.6.2.3",
+    "title": "Approve reimbursements and advances",
+    "id": 10882
+  },
+  {
+    "code": "9.6.2.4",
+    "title": "Process reimbursements and advances",
+    "id": 10883
+  },
+  {
+    "code": "9.6.2.5",
+    "title": "Manage personal accounts",
+    "id": 10884
+  },
+  {
+    "code": "9.6.3",
+    "title": "Manage corporate credit cards",
+    "id": 20929
+  },
+  {
+    "code": "9.6.3.1",
+    "title": "Establish corporate credit card policies and approval limits",
+    "id": 20930
+  },
+  {
+    "code": "9.6.3.2",
+    "title": "Process corporate credit card requests",
+    "id": 20931
+  },
+  {
+    "code": "9.6.3.3",
+    "title": "Order corporate credit cards",
+    "id": 20932
+  },
+  {
+    "code": "9.6.3.4",
+    "title": "Manage corporate credit card accounts",
+    "id": 20933
+  },
+  {
+    "code": "9.6.3.5",
+    "title": "Approve/Change credit limits",
+    "id": 20934
+  },
+  {
+    "code": "9.6.3.6",
+    "title": "Cancel/Deactivate credit card",
+    "id": 20935
+  },
+  {
+    "code": "9.7",
+    "title": "Manage treasury operations",
+    "id": 10734
+  },
+  {
+    "code": "9.7.1",
+    "title": "Manage treasury policies and procedures",
+    "id": 10758
+  },
+  {
+    "code": "9.7.1.1",
+    "title": "Establish scope and governance of treasury operations",
+    "id": 10885
+  },
+  {
+    "code": "9.7.1.2",
+    "title": "Establish and publish treasury policies",
+    "id": 10886
+  },
+  {
+    "code": "9.7.1.3",
+    "title": "Develop treasury procedures",
+    "id": 10887
+  },
+  {
+    "code": "9.7.1.4",
+    "title": "Monitor treasury procedures",
+    "id": 10888
+  },
+  {
+    "code": "9.7.1.5",
+    "title": "Audit treasury procedures",
+    "id": 10889
+  },
+  {
+    "code": "9.7.1.6",
+    "title": "Revise treasury procedures",
+    "id": 10890
+  },
+  {
+    "code": "9.7.1.7",
+    "title": "Develop and confirm internal controls for treasury",
+    "id": 10891
+  },
+  {
+    "code": "9.7.1.8",
+    "title": "Define treasury security requirements",
+    "id": 10892
+  },
+  {
+    "code": "9.7.2",
+    "title": "Manage cash",
+    "id": 10759
+  },
+  {
+    "code": "9.7.2.1",
+    "title": "Manage and reconcile cash positions",
+    "id": 10893
+  },
+  {
+    "code": "9.7.2.2",
+    "title": "Manage cash equivalents",
+    "id": 10894
+  },
+  {
+    "code": "9.7.2.3",
+    "title": "Process and oversee electronic fund transfers (EFTs)",
+    "id": 10895
+  },
+  {
+    "code": "9.7.2.4",
+    "title": "Develop cash flow forecasts",
+    "id": 10896
+  },
+  {
+    "code": "9.7.2.5",
+    "title": "Manage cash flows",
+    "id": 10897
+  },
+  {
+    "code": "9.7.2.6",
+    "title": "Produce cash management accounting transactions and reports",
+    "id": 10898
+  },
+  {
+    "code": "9.7.2.7",
+    "title": "Manage and oversee banking relationships",
+    "id": 10899
+  },
+  {
+    "code": "9.7.2.8",
+    "title": "Analyze, negotiate, resolve, and confirm bank fees",
+    "id": 10900
+  },
+  {
+    "code": "9.7.3",
+    "title": "Manage in-house bank accounts",
+    "id": 10760
+  },
+  {
+    "code": "9.7.3.1",
+    "title": "Manage in-house bank accounts for subsidiaries",
+    "id": 10901
+  },
+  {
+    "code": "9.7.3.2",
+    "title": "Manage and facilitate inter-company borrowing transactions",
+    "id": 10902
+  },
+  {
+    "code": "9.7.3.3",
+    "title": "Manage centralized outgoing payments on behalf of subsidiaries",
+    "id": 10903
+  },
+  {
+    "code": "9.7.3.4",
+    "title": "Manage central incoming payments on behalf of subsidiaries",
+    "id": 10904
+  },
+  {
+    "code": "9.7.3.5",
+    "title": "Manage internal payments and netting transactions",
+    "id": 10905
+  },
+  {
+    "code": "9.7.3.6",
+    "title": "Calculate interest and fees for in-house bank accounts",
+    "id": 10906
+  },
+  {
+    "code": "9.7.3.7",
+    "title": "Provide account statements for in-house bank accounts",
+    "id": 10907
+  },
+  {
+    "code": "9.7.4",
+    "title": "Manage debt and investment",
+    "id": 10761
+  },
+  {
+    "code": "9.7.4.1",
+    "title": "Establish investment policy",
+    "id": 14079
+  },
+  {
+    "code": "9.7.4.2",
+    "title": "Manage financial intermediary relationships",
+    "id": 10908
+  },
+  {
+    "code": "9.7.4.3",
+    "title": "Manage liquidity",
+    "id": 10909
+  },
+  {
+    "code": "9.7.4.4",
+    "title": "Manage issuer exposure",
+    "id": 10910
+  },
+  {
+    "code": "9.7.4.5",
+    "title": "Process and oversee debt and investment transactions",
+    "id": 10911
+  },
+  {
+    "code": "9.7.4.6",
+    "title": "Process and oversee foreign currency transactions",
+    "id": 10912
+  },
+  {
+    "code": "9.7.4.7",
+    "title": "Produce debt and investment accounting transaction reports",
+    "id": 10913
+  },
+  {
+    "code": "9.7.4.8",
+    "title": "Process and oversee interest rate transactions",
+    "id": 14210
+  },
+  {
+    "code": "9.7.5",
+    "title": "Monitor and execute risk and hedging transactions",
+    "id": 11208
+  },
+  {
+    "code": "9.7.5.1",
+    "title": "Develop risk management/hedging strategy",
+    "id": 12974
+  },
+  {
+    "code": "9.7.5.2",
+    "title": "Manage interest rate risk",
+    "id": 11209
+  },
+  {
+    "code": "9.7.5.2.1",
+    "title": "Manage interest rate market data",
+    "id": 19575
+  },
+  {
+    "code": "9.7.5.2.2",
+    "title": "Determine interest rate exposure for all markets",
+    "id": 19576
+  },
+  {
+    "code": "9.7.5.2.3",
+    "title": "Determine interest rate hedge requirements in accordance with risk policy",
+    "id": 19577
+  },
+  {
+    "code": "9.7.5.2.4",
+    "title": "Execute interest rate trades",
+    "id": 19578
+  },
+  {
+    "code": "9.7.5.3",
+    "title": "Manage foreign exchange risk",
+    "id": 11210
+  },
+  {
+    "code": "9.7.5.3.1",
+    "title": "Manage foreign exchange market data",
+    "id": 19579
+  },
+  {
+    "code": "9.7.5.3.2",
+    "title": "Determine foreign exchange exposure for all currencies",
+    "id": 19580
+  },
+  {
+    "code": "9.7.5.3.3",
+    "title": "Determine foreign exchange hedge requirements in accordance with risk policy",
+    "id": 19581
+  },
+  {
+    "code": "9.7.5.3.4",
+    "title": "Execute foreign exchange trades",
+    "id": 19582
+  },
+  {
+    "code": "9.7.5.3.5",
+    "title": "Manage foreign exchange balance sheet risk",
+    "id": 19583
+  },
+  {
+    "code": "9.7.5.4",
+    "title": "Manage exposure risk",
+    "id": 11211
+  },
+  {
+    "code": "9.7.5.4.1",
+    "title": "Determine current customer exposures and limit exceptions",
+    "id": 19584
+  },
+  {
+    "code": "9.7.5.4.2",
+    "title": "Resolve customer exposure limit violations",
+    "id": 19585
+  },
+  {
+    "code": "9.7.5.4.3",
+    "title": "Manage customer collateral",
+    "id": 19586
+  },
+  {
+    "code": "9.7.5.4.4",
+    "title": "Perform annual customer credit reviews",
+    "id": 19587
+  },
+  {
+    "code": "9.7.5.5",
+    "title": "Execute hedging transactions",
+    "id": 20137
+  },
+  {
+    "code": "9.7.5.5.1",
+    "title": "Measure physical positions",
+    "id": 19588
+  },
+  {
+    "code": "9.7.5.5.2",
+    "title": "Establish hedges",
+    "id": 19589
+  },
+  {
+    "code": "9.7.5.5.3",
+    "title": "Unwind hedges",
+    "id": 19590
+  },
+  {
+    "code": "9.7.5.5.4",
+    "title": "Evaluate and refine hedging positions",
+    "id": 11213
+  },
+  {
+    "code": "9.7.5.5.5",
+    "title": "Monitor credit",
+    "id": 11215
+  },
+  {
+    "code": "9.7.5.6",
+    "title": "Produce hedge accounting transactions and reports",
+    "id": 11214
+  },
+  {
+    "code": "9.7.6",
+    "title": "Manage financial fraud/dispute cases",
+    "id": 16958
+  },
+  {
+    "code": "9.8",
+    "title": "Manage internal controls",
+    "id": 10735
+  },
+  {
+    "code": "9.8.1",
+    "title": "Establish internal controls, policies, and procedures",
+    "id": 10762
+  },
+  {
+    "code": "9.8.1.1",
+    "title": "Establish board of directors and audit committee",
+    "id": 10914
+  },
+  {
+    "code": "9.8.1.2",
+    "title": "Define and communicate code of ethics",
+    "id": 10915
+  },
+  {
+    "code": "9.8.1.3",
+    "title": "Assign roles and responsibility for internal controls",
+    "id": 10916
+  },
+  {
+    "code": "9.8.1.4",
+    "title": "Define business process objectives and risks",
+    "id": 11250
+  },
+  {
+    "code": "9.8.1.5",
+    "title": "Define entity/unit risk tolerances",
+    "id": 11251
+  },
+  {
+    "code": "9.8.2",
+    "title": "Operate controls and monitor compliance with internal controls policies and procedures",
+    "id": 21574
+  },
+  {
+    "code": "9.8.2.1",
+    "title": "Monitor control effectiveness",
+    "id": 10918
+  },
+  {
+    "code": "9.8.2.2",
+    "title": "Remediate control deficiencies",
+    "id": 10919
+  },
+  {
+    "code": "9.8.3",
+    "title": "Report on internal controls compliance",
+    "id": 10764
+  },
+  {
+    "code": "9.8.3.1",
+    "title": "Report to external auditors",
+    "id": 10923
+  },
+  {
+    "code": "9.8.3.2",
+    "title": "Report to regulators, share-/debt-holders, securities exchanges, etc.",
+    "id": 10924
+  },
+  {
+    "code": "9.8.3.3",
+    "title": "Report to third parties",
+    "id": 10925
+  },
+  {
+    "code": "9.8.3.4",
+    "title": "Report to internal management",
+    "id": 10926
+  },
+  {
+    "code": "9.9",
+    "title": "Manage taxes",
+    "id": 10736
+  },
+  {
+    "code": "9.9.1",
+    "title": "Develop tax strategy and plan",
+    "id": 10765
+  },
+  {
+    "code": "9.9.1.1",
+    "title": "Develop foreign, national, state, and local tax strategy",
+    "id": 10927
+  },
+  {
+    "code": "9.9.1.2",
+    "title": "Consolidate and optimize total tax plan",
+    "id": 10928
+  },
+  {
+    "code": "9.9.1.3",
+    "title": "Maintain tax master data",
+    "id": 10929
+  },
+  {
+    "code": "9.9.2",
+    "title": "Process taxes",
+    "id": 10766
+  },
+  {
+    "code": "9.9.2.1",
+    "title": "Perform tax planning/strategy",
+    "id": 10930
+  },
+  {
+    "code": "9.9.2.2",
+    "title": "Prepare tax returns",
+    "id": 10931
+  },
+  {
+    "code": "9.9.2.3",
+    "title": "Prepare foreign taxes",
+    "id": 10932
+  },
+  {
+    "code": "9.9.2.4",
+    "title": "Calculate deferred taxes",
+    "id": 10933
+  },
+  {
+    "code": "9.9.2.5",
+    "title": "Account for taxes",
+    "id": 10934
+  },
+  {
+    "code": "9.9.2.6",
+    "title": "Monitor tax compliance",
+    "id": 10935
+  },
+  {
+    "code": "9.9.2.7",
+    "title": "Address tax inquiries",
+    "id": 10936
+  },
+  {
+    "code": "9.10",
+    "title": "Manage international funds/consolidation",
+    "id": 10737
+  },
+  {
+    "code": "9.10.1",
+    "title": "Monitor international rates",
+    "id": 10767
+  },
+  {
+    "code": "9.10.2",
+    "title": "Manage transactions",
+    "id": 10768
+  },
+  {
+    "code": "9.10.3",
+    "title": "Monitor currency exposure/hedge currency",
+    "id": 10769
+  },
+  {
+    "code": "9.10.4",
+    "title": "Report results",
+    "id": 10770
+  },
+  {
+    "code": "9.11",
+    "title": "Perform global trade services",
+    "id": 17059
+  },
+  {
+    "code": "9.11.1",
+    "title": "Screen sanctioned party list",
+    "id": 14090
+  },
+  {
+    "code": "9.11.2",
+    "title": "Control exports and imports",
+    "id": 14091
+  },
+  {
+    "code": "9.11.3",
+    "title": "Classify products",
+    "id": 14092
+  },
+  {
+    "code": "9.11.4",
+    "title": "Perform currency conversion",
+    "id": 19593
+  },
+  {
+    "code": "9.11.5",
+    "title": "Calculate duty",
+    "id": 14093
+  },
+  {
+    "code": "9.11.6",
+    "title": "Communicate with customs",
+    "id": 14094
+  },
+  {
+    "code": "9.11.7",
+    "title": "Document trade",
+    "id": 14095
+  },
+  {
+    "code": "9.11.8",
+    "title": "Process trade preferences",
+    "id": 14096
+  },
+  {
+    "code": "9.11.9",
+    "title": "Handle restitution",
+    "id": 14097
+  },
+  {
+    "code": "9.11.10",
+    "title": "Prepare letter of credit",
+    "id": 14098
+  }
+]
