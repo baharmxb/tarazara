@@ -3,7 +3,7 @@ import {addDemoRecords} from './fixtures.js';
 import {evaluate} from './processes.js';
 
 const storageKey='tarazara-pages-data-v1';
-export const demoUsers=Object.entries(actors).map(([username,actor])=>[username,actor.role]);
+export const demoUsers=Object.entries(actors).map(([username,actor])=>[username,actor.role+" · "+actor.name]);
 
 function read() {
   const saved=localStorage.getItem(storageKey);
