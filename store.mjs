@@ -4,14 +4,15 @@ import { dirname } from 'node:path';
 import { addDemoRecords, centers, counterparties } from './fixtures.mjs';
 import { invoiceLines, normalizeDigits, plainPersian } from './public/documents.js';
 
+const demoActorName = 'بهار موسائی شیرمحمد';
 export const actors = {
-  manager: { name:'سارا نادری', role:'مدیر مالی' },
-  accountant: { name:'نیما امیری', role:'حسابدار' },
-  treasury: { name:'آوا صادقی', role:'کارشناس خزانه' },
-  auditor: { name:'رها کاظمی', role:'حسابرس داخلی' },
-  employee: { name:'مینا رضایی', role:'کارمند' },
-  supplier: { name:'پارس‌قطعه', role:'تأمین‌کننده' },
-  customer: { name:'صنایع سپهر', role:'مشتری' },
+  manager: { name:demoActorName, role:'مدیر مالی' },
+  accountant: { name:demoActorName, role:'حسابدار' },
+  treasury: { name:demoActorName, role:'کارشناس خزانه' },
+  auditor: { name:demoActorName, role:'حسابرس داخلی' },
+  employee: { name:demoActorName, role:'کارمند' },
+  supplier: { name:demoActorName, role:'تأمین‌کننده' },
+  customer: { name:demoActorName, role:'مشتری' },
 };
 
 const staff = ['manager','accountant','treasury','auditor'];

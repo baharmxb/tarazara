@@ -311,3 +311,14 @@ td small { font-size: 10px; white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+.designer-credit {
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+.designer-credit strong { color: var(--ink); font-size: inherit; margin-inline-start: 4px; }
+.workspace-credit { margin: 0 24px; padding-block: 12px; }

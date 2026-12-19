@@ -207,14 +207,14 @@ function showLogin() {
   view=detail='';
   sessionStorage.removeItem('tarazara-session');
   app.innerHTML=`<main class="login-page"><section class="login-card">
-    <header><img src="/logo.svg" width="62" height="62" alt=""><div><strong>ترازآرا</strong><p>مدیریت مالی گروه تولیدی آفتاب</p></div></header>
+    <header><img src="/logo.svg" width="62" height="62" alt=""><div><strong>ترازآرا</strong></div></header>
     <h1>ورود به حساب کاربری</h1>
     <form id="login">
       <label class="field">نام کاربری<input dir="ltr" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="64"></label>
       <label class="field">رمز عبور<input dir="ltr" name="password" type="password" autocomplete="current-password" maxlength="128" required></label>
       <p role="alert" class="negative" id="login-error"></p>
       <button type="submit" class="button primary">ورود</button>
-    </form></section></main>`;
+    </form><footer class="designer-credit">طراح برنامه <strong>بهار موسائی شیرمحمد</strong></footer></section></main>`;
   const login=document.querySelector('#login');
   login.addEventListener('submit',async event=>{
     event.preventDefault();
@@ -275,6 +275,7 @@ function shell(content) {
       <small>${esc(state.actor.role)}</small></span><button class="button secondary" id="logout" type="button" data-help="برای ورود با حساب دیگر ابتدا خارج شوید.">خروج</button></div>
     </header>
     <main id="content" class="content" tabindex="-1">${content}</main>
+    <footer class="designer-credit workspace-credit">طراح برنامه <strong>بهار موسائی شیرمحمد</strong></footer>
   </div>`;
 }
 
