@@ -1,0 +1,8 @@
+{
+  "name": "Tarazara",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [4173],
+  "portsAttributes": {
+    "4173": { "label": "Tarazara", "onAutoForward": "notify" }
+  }
+}
