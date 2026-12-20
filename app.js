@@ -190,7 +190,11 @@ async function api(path,body) {
   }
 }
 
+let backDepth=0, navigationId;
+
 function enter(initial) {
+  navigationId=(!initial.session && sessionStorage.getItem('tarazara-navigation')) || crypto.randomUUID();
+  sessionStorage.setItem('tarazara-navigation',navigationId);
   roles=initial.actors;
   state=initial;
   session=initial.session??session;
@@ -199,6 +203,7 @@ function enter(initial) {
 }
 
 function showLogin() {
+  backDepth=0;
   hideHelp();
   toast.hidden=true;
   state=roles=session=result=null;
@@ -241,6 +246,12 @@ function navigation() {
 }
 
 function route(force=false) {
+  const marker=history.state;
+  if (marker?.tarazaraNavigation===navigationId) backDepth=marker.backDepth;
+  else {
+    backDepth=view ? backDepth+1 : 0;
+    history.replaceState({tarazaraNavigation:navigationId,backDepth},'');
+  }
   const [next,id]=location.hash.slice(1).split('/');
   const pages=navigation();
   const page=pages.some(([key])=>key===next) ? next : 'dashboard';
@@ -269,6 +280,7 @@ function shell(content) {
   </aside>
   <div class="workspace">
     <header class="topbar"><div class="breadcrumb"><button id="menu" class="button secondary menu-button" type="button" aria-controls="sidebar" aria-expanded="${menuOpen}">منو</button>
+      <button id="go-back" class="button secondary back-button" type="button" ${!backDepth && view==='dashboard'?'disabled':''}>بازگشت</button>
       <span>${isFinance()||has('employee')?'فضای داخلی':'پرتال بیرونی'}</span><span aria-hidden="true">/</span><strong>${current}</strong></div>
       <div class="profile"><span class="avatar" aria-hidden="true">${esc(state.actor.name[0])}</span><span class="profile-label"><strong>${esc(state.actor.name)}</strong>
       <small>${esc(state.actor.role)}</small></span><button class="button secondary" id="logout" type="button" data-help="برای ورود با حساب دیگر ابتدا خارج شوید.">خروج</button></div>
@@ -795,6 +807,15 @@ document.addEventListener('click',event=>{
     remove.closest('[data-line]').remove();
     updateLineTotal(editor);
     editor.querySelector('[data-add-line]').focus();
+  }
+  if(event.target.id==='go-back') {
+    if (backDepth) {
+      event.target.disabled=true;
+      history.back();
+    } else {
+      history.replaceState(history.state,'','#dashboard');
+      route();
+    }
   }
   if(event.target.id==='menu') {
     menuOpen=!menuOpen;

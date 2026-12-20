@@ -323,3 +323,11 @@ td small { font-size: 10px; white-space: nowrap; }
 }
 .designer-credit strong { color: var(--ink); font-size: inherit; margin-inline-start: 4px; }
 .workspace-credit { margin: 0 24px; padding-block: 12px; }
+
+.back-button { white-space: nowrap; }
+.back-button:disabled { cursor: default; }
+@media (max-width: 470px) {
+  .back-button { padding-inline: 8px; }
+  .profile-label { min-width: 0; max-width: 110px; }
+  .profile-label strong { overflow: hidden; text-overflow: ellipsis; }
+}
